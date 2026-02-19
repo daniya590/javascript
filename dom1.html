@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Manipulation</title>
+</head>
+<body>
+    <h1 id="myh1">JS is Awesome</h1>
+    <script >
+        let ele=document.getElementById("myh1")
+        // console.log(ele);
+        // console.log(ele.textContent)
+        // ele.innerHTML="<u>changed from JS</u>"
+        const changecontent=(newcontent)=>
+        ele.textContent=newcontent
+        function changeColor(newcolor)
+        {
+            ele.style.color=newcolor
+        }
+        function setUnderline(status)
+        {
+            if(status)
+            ele.style.textDecoration="underline"
+            else
+            ele.style.textDecoration="none"
+        }
+
+    </script>
+</body>
+</html>
